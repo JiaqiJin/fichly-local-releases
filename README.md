@@ -1,25 +1,25 @@
 # Fichly Local para Windows
 
-Registro de jornada en un equipo compartido de Windows x64. La activación y los fichajes funcionan sin conexión. Se necesita un código de activación del proveedor.
+Registro de jornada en un ordenador compartido de la tienda, con Windows x64. Cada persona ficha con su PIN. Para activar y fichar no hace falta internet. Necesitas un código de activación de tu proveedor.
 
-**[Descargar Fichly Local y consultar todas las versiones](https://github.com/JiaqiJin/fichly-local-releases/releases)**
+**[Descargar la última versión](https://github.com/JiaqiJin/fichly-local-releases/releases/latest)**: en **Assets**, descarga **Fichly-Local-Setup-x64.exe**.
 
-En la versión deseada, abre **Assets** y descarga **Fichly-Local-Setup-x64.exe**. Las versiones marcadas como **Pre-release** son pilotos para evaluación con datos ficticios. El instalador no lleva firma Authenticode.
+Manual: [español](MANUAL-ES.md) · [中文](MANUAL-ZH.md)
+
+El instalador no lleva firma Authenticode, así que Windows puede mostrar un aviso. Las versiones marcadas como **Pre-release** (0.3.3 y anteriores) son pilotos de otra aplicación: no las instales y no uses sus códigos `FL1-`.
 
 ## Actualizar
 
-1. Guarda una copia de seguridad desde Administración → Informes.
-2. Desde la versión 0.2.0, abre Administración → Configuración → Buscar actualizaciones. Si utilizas una versión anterior, descarga el instalador desde esta página.
-3. Cierra Fichly y ejecuta el instalador con el mismo usuario de Windows. Comprueba los últimos registros antes de volver a utilizarlo.
+Abre Administración → Configuración → Este ordenador y pulsa «Actualizar ahora». Fichly guarda una copia antes de instalar.
 
-## Comprobar una descarga manual
+## Comprobar la descarga
 
-Cada versión incluye un archivo pequeño llamado **SHA256SUMS.txt**. Contiene la huella del instalador de esa versión. No es una licencia y no se instala. En PowerShell, desde la carpeta de descarga, ejecuta
+En PowerShell, desde la carpeta de descarga:
 
     Get-FileHash .\Fichly-Local-Setup-x64.exe -Algorithm SHA256
 
-Compara el resultado con el texto de la misma versión. Si difieren, no ejecutes el instalador. Esta comprobación indica si el archivo coincide con el publicado, sin autenticar por sí sola la identidad del editor.
+Compara el resultado con **SHA256SUMS.txt** de la misma versión. Si no coinciden, no ejecutes el instalador. Esta comprobación no demuestra por sí sola quién lo publicó.
 
-Este repositorio solo distribuye instaladores y archivos de verificación. Evita publicar aquí información de empleados, copias de seguridad o códigos de activación.
+Este repositorio solo distribuye instaladores y manuales. No publiques aquí datos de empleados, copias de seguridad ni códigos de activación.
 
 [Powered by NexoFlux ↗](https://nexoflux.dev)
