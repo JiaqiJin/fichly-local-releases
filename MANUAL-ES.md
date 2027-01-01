@@ -1,6 +1,6 @@
 # Manual de Fichly Local
 
-Para la versión 0.5.0. Fichly funciona en un ordenador Windows de la tienda y cada persona ficha con su PIN. Para fichar no hace falta internet.
+Para la versión 0.5.1. Fichly funciona en un ordenador Windows de la tienda y cada persona ficha con su PIN. Para fichar no hace falta internet.
 
 ## 1. Dos ventanas
 
@@ -10,6 +10,8 @@ Para la versión 0.5.0. Fichly funciona en un ordenador Windows de la tienda y c
 | **Administración** | La empresa   | Añadir empleados, ver y exportar horas, ajustes     |
 
 El kiosco se queda abierto. Para administrar, pulsa «Administración» y entra con tu correo y tu contraseña. Esa ventana se cierra sola tras 10 minutos sin uso, al bloquear Windows o cuando alguien usa el kiosco. Antes de alejarte del ordenador, pulsa «Volver al kiosco».
+
+Fichly empieza en chino. En las pantallas de activación, registro e inicio de sesión, elige **中文**, **Español** o **English** arriba a la derecha; después, en el menú de tu cuenta, «Idioma». El idioma elegido en Administración se recuerda y pasa a ser el del kiosco. En el kiosco, cada persona puede cambiarlo solo para su turno.
 
 ## 2. Primera instalación
 

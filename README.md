@@ -4,7 +4,7 @@ Registro de jornada en un ordenador compartido de la tienda, con Windows x64. Ca
 
 **[Descargar la última versión](https://github.com/JiaqiJin/fichly-local-releases/releases/latest)**: en **Assets**, descarga **Fichly-Local-Setup-x64.exe**.
 
-Manual: [español](MANUAL-ES.md) · [中文](MANUAL-ZH.md)
+Manual: [español](MANUAL-ES.md) · [中文（店主，PDF）](Fichly-Local-manual-zh.pdf) · [中文（员工，PDF）](Fichly-Local-employees-zh.pdf)
 
 El instalador no lleva firma Authenticode, así que Windows puede mostrar un aviso. Las versiones marcadas como **Pre-release** (0.3.3 y anteriores) son pilotos de otra aplicación: no las instales y no uses sus códigos `FL1-`.
 
