@@ -1,6 +1,6 @@
 # Manual de Fichly Local
 
-Para la versión 0.5.1. Fichly funciona en un ordenador Windows de la tienda y cada persona ficha con su PIN. Para fichar no hace falta internet.
+Para la versión 0.5.2. Fichly funciona en un ordenador Windows de la tienda y cada persona ficha con su PIN. Para fichar no hace falta internet.
 
 ## 1. Dos ventanas
 
@@ -10,6 +10,8 @@ Para la versión 0.5.1. Fichly funciona en un ordenador Windows de la tienda y c
 | **Administración** | La empresa   | Añadir empleados, ver y exportar horas, ajustes     |
 
 El kiosco se queda abierto. Para administrar, pulsa «Administración» y entra con tu correo y tu contraseña. Esa ventana se cierra sola tras 10 minutos sin uso, al bloquear Windows o cuando alguien usa el kiosco. Antes de alejarte del ordenador, pulsa «Volver al kiosco».
+
+Para cerrar Fichly, pulsa la X de la ventana. Mientras esté cerrado no se puede fichar. Si activaste ocupar toda la pantalla, solo se cierra desde «Configuración → Este ordenador».
 
 Fichly empieza en chino. En las pantallas de activación, registro e inicio de sesión, elige **中文**, **Español** o **English** arriba a la derecha; después, en el menú de tu cuenta, «Idioma». El idioma elegido en Administración se recuerda y pasa a ser el del kiosco. En el kiosco, cada persona puede cambiarlo solo para su turno.
 
@@ -29,7 +31,7 @@ Fichly empieza en chino. En las pantallas de activación, registro e inicio de s
 
 Todas están en «Configuración». Mientras falte alguna de las dos primeras, «Inicio» te lo recordará.
 
-1. **Copias** (Este ordenador): conecta una memoria USB, elígela y pon una contraseña de al menos 12 caracteres. No elijas el disco del propio ordenador. **Si olvidas esa contraseña, nadie podrá abrir las copias.**
+1. **Copias** (Este ordenador): elige cualquier carpeta y pon una contraseña de al menos 12 caracteres. Si la carpeta está en este mismo ordenador y se estropea o lo roban, se pierden el registro y las copias. **Si olvidas esa contraseña, nadie podrá abrir las copias.**
 2. **Código de recuperación** (Este ordenador → Crear código): escríbelo en papel y guárdalo donde la plantilla no lo vea. Es la única forma de entrar si olvidas tu contraseña.
 3. **Documentos**: pon el NIF en «General», completa el contacto e imprime:
    - La información sobre datos personales: cada persona firma una copia antes de empezar a fichar.
@@ -66,9 +68,9 @@ El registro se conserva al menos cuatro años.
 
 ## 6. Copias
 
-- Con Fichly abierto y la memoria conectada, se hace una copia cada cuatro horas. Queda una por día del mes y otra por cada mes.
-- Si «Inicio» avisa de que la copia no está al día, conecta la memoria y pulsa «Copiar ahora» en «Configuración → Este ordenador».
-- Es mejor usar dos memorias y guardar una fuera de la tienda.
+- Con Fichly abierto, se hace una copia cada cuatro horas. Queda una por día del mes y otra por cada mes.
+- Si «Inicio» avisa de que la copia no está al día, comprueba la carpeta de las copias y pulsa «Copiar ahora» en «Configuración → Este ordenador».
+- Las copias pueden estar en cualquier carpeta. Si solo están en este ordenador, copia de vez en cuando los archivos a otro sitio, por ejemplo una memoria USB.
 - La copia de cada día se sustituye el mismo día del mes siguiente. La de cada mes se conserva.
 - Si cambias el lugar o la contraseña, las copias anteriores se quedan donde estaban y se abren con **la contraseña de entonces**. Guárdala.
 
@@ -86,7 +88,7 @@ Si Fichly avisa de que no puede leer el registro, pulsa «Restaurar una copia».
 ## 8. Actualizar
 
 1. Cuando nadie esté fichando, abre «Configuración → Este ordenador».
-2. Conecta la memoria de las copias.
+2. Comprueba que la carpeta de las copias está disponible (si es una memoria USB, conéctala).
 3. Si hay una versión nueva, pulsa «Actualizar ahora». Fichly hace una copia, se instala y se vuelve a abrir.
 
 Buscar versiones necesita internet, pero no envía datos de la tienda.
